@@ -383,6 +383,7 @@ export default function ManageQuestions() {
                     <option value="javascript">JavaScript</option>
                     <option value="sql">SQL</option>
                     <option value="bash">Bash</option>
+                    <option value="jsx">JSX</option>
                   </select>
                 </div>
               </div>
